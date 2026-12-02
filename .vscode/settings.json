@@ -1,0 +1,17 @@
+{
+    "java.server.launchMode": "Standard",
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "out",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar"
+    ],
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-17",
+            "path": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.14.7-hotspot",
+            "default": true
+        }
+    ]
+}
